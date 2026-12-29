@@ -41,7 +41,7 @@ The discarded attempt's *content* is gone; its *trajectory* is preserved, becaus
 - Target a self-imposed ceiling of **4000 tokens**. This is a limit, not a truncation — write densely and stop naturally at or under the ceiling. Never cut mid-thought; if a section would exceed the budget, compress its wording rather than truncating it.
 
 ## 7. Output Convention
-1. Resolve the project/workspace root — check `cwd` first, crawl upward only on a miss (same resolution order as the `tldr` skill).
+1. Resolve the project/workspace root — check `cwd` first, crawl upward only on a miss.
 2. Ensure `session-records/` exists at that root (`mkdir -p session-records`).
 3. Write the record **only** to a new markdown file:
    `session-records/YYYYMMDDHHMMSS_<very-short-desc>.md`
@@ -55,6 +55,6 @@ Use the structure in `TEMPLATE.md` (same headings, same order). Fill each sectio
 ## 9. Installing This Skill
 This skill is portable. When installing it into a host agent, follow that host's own skill convention:
 
-- In **zeroclaw**, place the files at `skills-chest/session-compactor/SKILL.md` and `skills-chest/session-compactor/TEMPLATE.md`.
+- Place the files at `<skills-dir>/session-compactor/SKILL.md` and `<skills-dir>/session-compactor/TEMPLATE.md`, where `<skills-dir>` is whatever directory the host agent loads skills from.
 - The skill folder is self-contained: `SKILL.md` (these instructions) and `TEMPLATE.md` (the output scaffold).
 - Do not rename the folder; keep the trigger word aligned with the folder name.

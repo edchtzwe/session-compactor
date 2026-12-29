@@ -23,4 +23,4 @@ A single timestamped markdown file shaped like a progress record:
 - `TEMPLATE.md` — the output scaffold the skill fills in.
 
 ## Installing
-Follow your host agent's skill convention. In zeroclaw, place the files under `skills-chest/session-compactor/`.
+Follow your host agent's skill convention: place the files under `<skills-dir>/session-compactor/`, where `<skills-dir>` is whatever directory the host loads skills from.
